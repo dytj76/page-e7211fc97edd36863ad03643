@@ -1,0 +1,122 @@
+{
+  "version": 2,
+  "template_version": "d39ce472eeb3cc3f10e7",
+  "page_size": 20,
+  "site_id": "387573afe63e159a3f51d1e3",
+  "owner": "dytj76",
+  "repo": "page-e7211fc97edd36863ad03643",
+  "title": "懂的都懂(-Could)",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "e7211fc97edd36863ad03643",
+      "a": "懂的都懂(-Could)",
+      "b": "2027官方最新地址导航",
+      "entity": "懂的都懂(-Could)",
+      "brand": "懂的都懂(-Could)",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "d837a4181128189fa8b633a5e5e96b47cf0050473db7af00541dcaf1991e0984",
+      "content": {
+        "primary_entity": "懂的都懂(-Could)",
+        "keyword1": "懂的都懂(-Could)",
+        "keyword2": "2027官方最新地址导航",
+        "content": {
+          "AI_CLIENTS_INTRO": "按设备系统选择对应客户端，参考订阅导入说明完成配置。",
+          "AI_CLIENTS_TITLE": "客户端选择",
+          "AI_CLOSING_TEXT": "根据设备数量与流量需求选定套餐，参考客户端文档完成订阅配置。",
+          "AI_CLOSING_TITLE": "选对套餐，连上就好",
+          "AI_DESCRIPTION": "，围绕设备数量、流量需求与订阅周期提供三档套餐，基础版适合轻量使用，旗舰版兼顾流媒体与游戏加速，团队版面向多设备协作场景，可在各平台客户端导入订阅后使用。",
+          "AI_FEATURES_INTRO": "从设备数量、流量大小和订阅周期三个角度挑选合适的套餐。",
+          "AI_FEATURES_TITLE": "套餐与设备",
+          "AI_FEATURE_TEXT_1": "基础版每月100GB流量，支持3台设备同时在线，适合个人日常浏览。",
+          "AI_FEATURE_TEXT_2": "旗舰版每月300GB流量，支持5台设备，含IPLC专线游戏加速优化。",
+          "AI_FEATURE_TEXT_3": "团队版每月1000GB流量，支持20台设备，含VIP专属高带宽节点。",
+          "AI_FEATURE_TITLE_1": "轻量入门",
+          "AI_FEATURE_TITLE_2": "均衡性能",
+          "AI_FEATURE_TITLE_3": "多设备协作",
+          "AI_GUIDE_INTRO": "按需求选套餐、查看设备适配要求、依客户端文档导入订阅三步完成。",
+          "AI_GUIDE_TITLE": "使用步骤",
+          "AI_HERO_INTRO": "懂的都懂(-Could)为跨境访问提供多档订阅套餐，覆盖个人到团队的多设备场景。根据设备数量、月流量与加速需求选定版本，再按客户端文档完成订阅配置即可使用。",
+          "AI_HERO_SUBTITLE": "多档套餐适配不同设备数量",
+          "AI_HIGHLIGHT_1": "三档套餐覆盖个人到团队",
+          "AI_HIGHLIGHT_2": "按设备数量与流量灵活匹配",
+          "AI_HIGHLIGHT_3": "订阅周期支持月付或年付",
+          "AI_PLANS_INTRO": "基础版¥15/月或¥150/年，旗舰版¥35/月或¥350/年，团队版¥85/月或¥850/年。",
+          "AI_PLANS_TITLE": "套餐对比",
+          "AI_STEP_TEXT_1": "根据同时在线的设备数量与每月流量需求，从基础版、旗舰版、团队版中筛选合适档位。",
+          "AI_STEP_TEXT_2": "对照套餐支持设备数与客户端系统要求，确认常用设备可以完成订阅导入。",
+          "AI_STEP_TEXT_3": "参考对应客户端的订阅配置文档，导入订阅信息后开始使用。",
+          "AI_STEP_TITLE_1": "选套餐",
+          "AI_STEP_TITLE_2": "查适配",
+          "AI_STEP_TITLE_3": "配订阅",
+          "AI_VISUAL_TITLE": "懂的都懂(-Could)套餐速览",
+          "AI_FAQ_ANSWER_1": "基础版支持 3 台设备同时在线，适合个人手机加电脑的场景；旗舰版支持 5 台，覆盖手机、平板与电脑；团队版支持 20 台，适合小型团队或家庭多设备环境。",
+          "AI_FAQ_ANSWER_2": "基础版每月 100GB，旗舰版每月 300GB，团队版每月 1000GB。日常浏览与视频观看可选基础版，重度流媒体或游戏加速建议旗舰版以上。",
+          "AI_FAQ_ANSWER_3": "打开所选客户端，进入订阅或配置页面，粘贴由购买后获得的订阅链接，更新配置并选择节点连接即可。不同客户端导入方式不同，请依客户端文档配置。",
+          "AI_FAQ_ANSWER_4": "基础版解锁基础流媒体，旗舰版与团队版支持全节点原生流媒体解锁。若主要用 Netflix、Disney+ 等，建议选择旗舰版或团队版。",
+          "AI_FAQ_ANSWER_5": "月付灵活，适合短期使用；年付价格更优，基础版按年付仅需 ¥150/年，旗舰版 ¥350/年，团队版 ¥850/年。长期使用推荐年付。",
+          "AI_FAQ_INTRO": "订阅导入、设备限制与付费周期。",
+          "AI_FAQ_QUESTION_1": "一个套餐可以同时几台设备在线？",
+          "AI_FAQ_QUESTION_2": "不同套餐的流量额度差多少？",
+          "AI_FAQ_QUESTION_3": "订阅链接怎么导入客户端？",
+          "AI_FAQ_QUESTION_4": "流媒体解锁和游戏加速怎么选套餐？",
+          "AI_FAQ_QUESTION_5": "月付和年付怎么选更合适？",
+          "AI_FAQ_TITLE": "常见问题"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "domain": {
+    "apex": "opxymg.cn",
+    "host": "opxymg.cn"
+  },
+  "file_hashes": {
+    "index.html": "dc511f449d1979149c74bc553311c781850680de3d106ab8c639955f029fdd19",
+    "sitemap.xml": "5316522b23bb3b84a3d42343afa1a5f835bde68322c017f448b50a26a5fd38c7",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "8872cdb6e229c2b2514bac97a1ea573f136688b82260a9326418848e5fea856f",
+    "robots.txt": "189a04b56ee63f0a483da6e27eefd709da0b7adc252501bcd6ab4bc2fc7de09c",
+    "0021c57dba3c43382d0dbc24c48bd4b6.txt": "209ee9a7259ee10fd1deca7eda21e015581d4e8d6a7f21b26592bb2348503103"
+  },
+  "revision": "2995e10ac4ad6e8e9cc7ab1ee1064ca1a72801ecdd443e031026b5d1aeba90c8"
+}
